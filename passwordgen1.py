@@ -1,0 +1,5 @@
+print("Welcome to your password generator")
+first_name = input("What is your first name?\n")
+surname = input("What is your surname?\n")
+birthdate = input("What's your birthdate (month and year excluded)?\n")
+print("Your password is " + first_name[:3] + surname[:3] + "@"  + birthdate)
